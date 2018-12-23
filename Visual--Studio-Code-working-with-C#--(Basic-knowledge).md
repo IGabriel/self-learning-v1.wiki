@@ -35,6 +35,12 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 * Make MyConsole reference MyLibrary  
 `dotnet add MyConsole/MyConsole.csproj reference MyLibrary/MyLibrary.csproj`  
 
+* List all reference for the project  
+`dotnet list MyConsole\MyConsole.csproj reference`  
+
+* Remove a reference from the project  
+`dotnet remove MyConsole\MyConsole.csproj reference MyLibrary\MyLibrary.csproj`  
+
 * Build the solution  
 `dotnet build MySolution.sln`  
 
