@@ -1,0 +1,1 @@
+* My first dot net core solution
