@@ -43,3 +43,18 @@ Can be run on cmd, PowerShell and Visual Studio Code Terminal
 
 * Run the project:  
 `dotnet run --project .\MyConsole\MyConsole.csproj`  
+
+* Add xUnit project:  
+
+* install Moq by NuGet:  
+
+* Run the xUnit project:  
+
+* Run all the xUnit projects in the solution:  
+
+***
+### Reference
+* [Using .NET Core in Visual Studio Code](https://code.visualstudio.com/docs/other/dotnet)  
+* [Working with C#](https://code.visualstudio.com/docs/languages/csharp)  
+* [dotnet command](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet?tabs=netcore21)  
+* [Desktop .NET Framework](https://github.com/OmniSharp/omnisharp-vscode/wiki/Desktop-.NET-Framework)  
