@@ -25,3 +25,7 @@ Run Visual Studio code, install the extensions:
 4. Open Visual Studio Code
 * On command line windows, type: **code**
 * On window file resource explorer, open context menu and select  **Open with Code**
+
+***
+### dotnet cmdlet
+
