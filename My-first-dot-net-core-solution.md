@@ -15,12 +15,13 @@ Run Visual Studio code, install the extensions:
 
 ***
 
-### * Integrate with GitHub
-### * Create solution file
-### * Add console project
-### * Add class library project
-### * Reference class library project
-### * Build and run solution
-### * Add NuGet reference
-### * Add xUnit project
-### * Run xUnit tests
+### Work with GitHub
+1. Create your repository on GitHub
+
+2. Clone the repository from GitHub
+
+3. Navigate to the root folder of the repository
+
+4. Open Visual Studio Code
+* On command line windows, type: **code**
+* On window file resource explorer, open context menu and select  **Open with Code**
