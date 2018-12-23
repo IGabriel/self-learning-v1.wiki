@@ -1,1 +1,1 @@
-* [C# on Visual Studio Code Basic](https://github.com/IGabriel/self-learning-v1/wiki/C%23-on-Visual--Studio-Code---Basic)
+* [Visual Studio Code working with C# (Basic knowledge)](https://github.com/IGabriel/self-learning-v1/wiki/Visual--Studio-Code-working-with-C%23--(Basic-knowledge))
