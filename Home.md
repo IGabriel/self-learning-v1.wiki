@@ -1,1 +1,1 @@
-* My first dot net core solution
+* [My first dot net core solution](https://github.com/IGabriel/self-learning-v1/wiki/My-first-dot-net-core-solution)
