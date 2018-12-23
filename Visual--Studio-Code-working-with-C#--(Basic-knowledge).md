@@ -18,7 +18,7 @@ Run Visual Studio code, install the extensions:
 
 ***
 ### dotnet.exe
-Can be run on cmd, PowerShell and Visual Studio Code Terminal  
+Can be run on cmd, PowerShell or Visual Studio Code Terminal  
 * Create a solution "MySoluiton" (subfolder will be created too):   
 `dotnet new sln -o MySolution`  
 
@@ -53,7 +53,7 @@ Can be run on cmd, PowerShell and Visual Studio Code Terminal
 * Run all the xUnit projects in the solution:  
 
 ***
-### Reference
+### References
 * [Using .NET Core in Visual Studio Code](https://code.visualstudio.com/docs/other/dotnet)  
 * [Working with C#](https://code.visualstudio.com/docs/languages/csharp)  
 * [dotnet command](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet?tabs=netcore21)  
