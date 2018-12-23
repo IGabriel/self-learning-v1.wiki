@@ -1,1 +1,1 @@
-* [My first dot net core solution](https://github.com/IGabriel/self-learning-v1/wiki/My-first-dot-net-core-solution)
+* [C# on Visual Studio Code Basic](https://github.com/IGabriel/self-learning-v1/wiki/C%23-on-Visual--Studio-Code---Basic)
