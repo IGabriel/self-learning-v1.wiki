@@ -19,14 +19,14 @@ Run Visual Studio code, install the extensions:
 ***
 ### dotnet.exe
 Can be run on cmd, PowerShell or Visual Studio Code Terminal  
-* Create a solution "MySoluiton" (subfolder will be created too):   
-`dotnet new sln -o MySolution`  
+* Create a solution "MyFistDotNetCoreSoluiton" (subfolder will be created too):   
+`dotnet new sln -o MyFistDotNetCoreSoluiton`  
 
 * Create a console project"MyConsole", (subfolder will be created too):  
 `dotnet new console -o MyConsole`  
 
 * Add the exists console project into solution:  
-`dotnet sln MySolution.sln add MyConsole/MyConsole.csproj`  
+`dotnet sln MyFistDotNetCoreSoluiton.sln add MyConsole/MyConsole.csproj`  
 
 * Create a class library project "MyLibrary"(subfolder will be created too):  
 `dotnet new classlib -o MyLibrary`  
@@ -42,7 +42,7 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 `dotnet remove MyConsole\MyConsole.csproj reference MyLibrary\MyLibrary.csproj`  
 
 * Build the solution  
-`dotnet build MySolution.sln`  
+`dotnet build MyFistDotNetCoreSoluiton.sln`  
 
 * Build the project:  
 `dotnet build .\MyConsole\MyConsole.csproj`  
@@ -60,10 +60,10 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 
 * List all project in solution:  
-`dotnet sln MySolution.sln list`  
+`dotnet sln MyFistDotNetCoreSoluiton.sln list`  
 
 * Remove a project from solution:  
-`dotnet sln MySolution.sln remove MyLibrary\MyLibrary.csproj`  
+`dotnet sln MyFistDotNetCoreSoluiton.sln remove MyLibrary\MyLibrary.csproj`  
 
 ***
 ### References
