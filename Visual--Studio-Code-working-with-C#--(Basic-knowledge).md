@@ -46,7 +46,7 @@ Can be run on cmd, PowerShell and Visual Studio Code Terminal
 
 * Add xUnit project:  
 
-* install Moq by NuGet:  
+* Install Moq by NuGet:  
 
 * Run the xUnit project:  
 
