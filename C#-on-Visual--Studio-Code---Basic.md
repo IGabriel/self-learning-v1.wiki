@@ -35,3 +35,11 @@ Can be run on cmd, PowerShell and Visual Studio Code Terminal
 * Make MyConsole reference MyLibrary  
 `dotnet add MyConsole/MyConsole.csproj reference MyLibrary/MyLibrary.csproj`  
 
+* Build the solution  
+`dotnet build MySolution.sln`  
+
+* Build the project:  
+`dotnet build .\MyConsole\MyConsole.csproj`  
+
+* Run the project:  
+`dotnet run --project .\MyConsole\MyConsole.csproj`  
