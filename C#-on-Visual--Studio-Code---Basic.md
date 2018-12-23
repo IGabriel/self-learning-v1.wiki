@@ -19,12 +19,19 @@ Run Visual Studio code, install the extensions:
 ***
 ### dotnet.exe
 Can be run on cmd, PowerShell and Visual Studio Code Terminal  
-* Create subfolder "MySoluiton", and create a solution file "MySoluiton.sln" in the subfolder:   
+* Create a solution "MySoluiton" (subfolder will be created too):   
 `dotnet new sln -o MySolution`  
 
-* Create subfolder "MyConsole", and create C# console project in the subfolder:  
+* Create a console project"MyConsole", (subfolder will be created too):  
 `dotnet new console -o MyConsole`  
 
-* Add a exists project into solution:  
-`dotnet sln MySolution.sln add MyConsole/MyConsole.csproj`
+* Add the exists console project into solution:  
+`dotnet sln MySolution.sln add MyConsole/MyConsole.csproj`  
+
+* Create a class library project "MyLibrary"(subfolder will be created too):  
+`dotnet new classlib -o MyLibrary`  
+
+* Add the exists console project into solution. (The same as the console project)  
+* Make MyConsole reference MyLibrary  
+`dotnet add MyConsole/MyConsole.csproj reference MyLibrary/MyLibrary.csproj`  
 
