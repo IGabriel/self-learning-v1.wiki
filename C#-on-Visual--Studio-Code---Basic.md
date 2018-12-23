@@ -1,5 +1,5 @@
 ### Prerequisite
-Download and install Visual Studio Code[Visual Studio Code](https://code.visualstudio.com).  
+Download and install [Visual Studio Code](https://code.visualstudio.com).  
 Download and install [.Net Core](https://dotnet.microsoft.com/).  
 Run Visual Studio code, install the extensions:  
 > [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)  
@@ -19,7 +19,12 @@ Run Visual Studio code, install the extensions:
 ***
 ### dotnet.exe
 Can be run on cmd, PowerShell and Visual Studio Code Terminal  
-* Create a solution file. (Folder with the same name is created too):  
-        dotnet new sln -o MySolution
-* Create a solution file. (Folder with the same name is created too)
+* Create subfolder "MySoluiton", and create a solution file "MySoluiton.sln" in the subfolder:   
+`dotnet new sln -o MySolution`  
+
+* Create subfolder "MyConsole", and create C# console project in the subfolder:  
+`dotnet new console -o MyConsole`  
+
+* Add a exists project into solution:  
+`dotnet sln MySolution.sln add MyConsole/MyConsole.csproj`
 
