@@ -58,6 +58,10 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Run all the xUnit projects in the solution:  
 
+
+* List all project in solution:  
+`dotnet sln MySolution.sln list`  
+
 * Remove a project from solution:  
 `dotnet sln MySolution.sln remove MyLibrary\MyLibrary.csproj`  
 
