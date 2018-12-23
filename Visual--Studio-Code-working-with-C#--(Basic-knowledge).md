@@ -58,6 +58,9 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Run all the xUnit projects in the solution:  
 
+* Remove a project from solution:  
+`dotnet sln MySolution.sln remove MyLibrary\MyLibrary.csproj`  
+
 ***
 ### References
 * [Using .NET Core in Visual Studio Code](https://code.visualstudio.com/docs/other/dotnet)  
