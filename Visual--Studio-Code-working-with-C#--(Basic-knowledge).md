@@ -58,6 +58,9 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Run all the xUnit projects in the solution:  
 
+* Run a specified unit test:  
+
+* Debug a specified unit test:  
 
 * List all project in solution:  
 `dotnet sln MyFistDotNetCoreSoluiton.sln list`  
