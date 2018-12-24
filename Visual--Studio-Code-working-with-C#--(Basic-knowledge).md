@@ -14,7 +14,7 @@ Run Visual Studio code, install the extensions:
 3. Navigate to the root folder of the repository  
 4. Open Visual Studio Code
 * On command line windows, type: **code**
-* On window file resource explorer, open context menu and select  **Open with Code**
+* On File Explorer, open context menu and select  **Open with Code**
 
 ***
 ### dotnet.exe
