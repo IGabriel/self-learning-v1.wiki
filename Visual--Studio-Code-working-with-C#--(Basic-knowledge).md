@@ -51,6 +51,8 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 `dotnet run --project MyConsole\MyConsole.csproj`  
 
 * Add xUnit project:  
+`dotnet new xunit -o MyLibrary.Test`  
+`dotnet sln .\MyFirstDotNetCoreSoluiton.sln add .\MyLibrary.Test\MyLibrary.Test.csproj`  
 
 * Install Moq by NuGet:  
 
