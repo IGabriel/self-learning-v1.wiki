@@ -19,14 +19,14 @@ Run Visual Studio code, install the extensions:
 ***
 ### dotnet.exe
 Can be run on cmd, PowerShell or Visual Studio Code Terminal  
-* Create a solution "MyFistDotNetCoreSoluiton" (subfolder will be created too):   
-`dotnet new sln -o MyFistDotNetCoreSoluiton`  
+* Create a solution "MyFirstDotNetCoreSoluiton" (subfolder will be created too):   
+`dotnet new sln -o MyFirstDotNetCoreSoluiton`  
 
 * Create a console project"MyConsole", (subfolder will be created too):  
 `dotnet new console -o MyConsole`  
 
 * Add the exists console project into solution:  
-`dotnet sln MyFistDotNetCoreSoluiton.sln add MyConsole/MyConsole.csproj`  
+`dotnet sln MyFirstDotNetCoreSoluiton.sln add MyConsole/MyConsole.csproj`  
 
 * Create a class library project "MyLibrary"(subfolder will be created too):  
 `dotnet new classlib -o MyLibrary`  
@@ -42,13 +42,13 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 `dotnet remove MyConsole\MyConsole.csproj reference MyLibrary\MyLibrary.csproj`  
 
 * Build the solution  
-`dotnet build MyFistDotNetCoreSoluiton.sln`  
+`dotnet build MyFirstDotNetCoreSoluiton.sln`  
 
 * Build the project:  
-`dotnet build .\MyConsole\MyConsole.csproj`  
+`dotnet build MyConsole\MyConsole.csproj`  
 
 * Run the project:  
-`dotnet run --project .\MyConsole\MyConsole.csproj`  
+`dotnet run --project MyConsole\MyConsole.csproj`  
 
 * Add xUnit project:  
 
@@ -63,10 +63,10 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 * Debug a specified unit test:  
 
 * List all project in solution:  
-`dotnet sln MyFistDotNetCoreSoluiton.sln list`  
+`dotnet sln MyFirstDotNetCoreSoluiton.sln list`  
 
 * Remove a project from solution:  
-`dotnet sln MyFistDotNetCoreSoluiton.sln remove MyLibrary\MyLibrary.csproj`  
+`dotnet sln MyFirstDotNetCoreSoluiton.sln remove MyLibrary\MyLibrary.csproj`  
 
 ***
 ### References
