@@ -63,7 +63,7 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Run all the xUnit projects in the solution:   
 `dotnet test MyFirstDotNetCoreSoluiton.sln`  
-`dotnet test .\MyLibrary.Test\MyLibrary.Test.csproj`  
+`dotnet test MyLibrary.Test\MyLibrary.Test.csproj`  
 
 * List all project in solution:  
 `dotnet sln MyFirstDotNetCoreSoluiton.sln list`  
