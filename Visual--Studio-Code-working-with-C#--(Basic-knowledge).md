@@ -57,13 +57,12 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Install Moq by NuGet:  
 
-* Run the xUnit project:  
+* Run and debug xUnit test case:  
+  It is a built-in function.  
 
-* Run all the xUnit projects in the solution:  
-
-* Run a specified unit test:  
-
-* Debug a specified unit test:  
+* Run all the xUnit projects in the solution:   
+`dotnet test MyFirstDotNetCoreSoluiton.sln`  
+`dotnet test .\MyLibrary.Test\MyLibrary.Test.csproj`  
 
 * List all project in solution:  
 `dotnet sln MyFirstDotNetCoreSoluiton.sln list`  
