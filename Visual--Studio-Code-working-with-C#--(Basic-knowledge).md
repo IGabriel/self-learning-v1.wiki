@@ -33,7 +33,7 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 
 * Add the exists console project into solution. (The same as the console project)  
 * Make MyConsole reference MyLibrary  
-`dotnet add MyConsole/MyConsole.csproj reference MyLibrary/MyLibrary.csproj`  
+`dotnet add MyConsole\MyConsole.csproj reference MyLibrary/MyLibrary.csproj`  
 
 * List all reference for the project  
 `dotnet list MyConsole\MyConsole.csproj reference`  
