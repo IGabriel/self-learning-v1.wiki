@@ -6,7 +6,7 @@ Download and install [Azure Functions Core Tools](https://github.com/Azure/azure
   * download and install [Node.js](https://nodejs.org/en/download/)   
   * Check Node.js version by cmdlet: `node -v`  
   * Check npm version by cmdlet: `npm -v`  
-  * Run the cmdlet to install Azure Functions Core Tools： `npm install -g azure-functions-core-tools`
+  * Run the cmdlet to install Azure Functions Core Tools： `npm i -g azure-functions-core-tools --unsafe-perm true`
 * [chocolatey](https://chocolatey.org/)  
   * Run PowerShell.exe as administrator  
   * Paste the text into your shell and press Enter: `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`  
