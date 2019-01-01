@@ -20,7 +20,16 @@ Run Visual Studio code, install the extensions:
 > [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)  
 > [Azure Functions for Visual Studio Code ](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions)  
 ***
+### Sign in to Azure  
+In Visual Studio Code, select the Azure logo to display the Azure: Functions area  
+![select the Azure logo](https://github.com/IGabriel/self-learning-v1/blob/master/Wiki/Create%20your%20first%20function%20using%20Visual%20Studio%20Code/select%20the%20Azure%20logo.png)  
+Click "Sign in to Azure"  
+When prompted on lower right corner, select **Copy & Open**  
+Paste the copied code in the **Device Login** page, verify the sign in for Visual Studio Code, then select **Continue**.  
+Complete the sign in using your Azure account credentials. After you have successfully signed in, you can close the browser.  
+***  
 
 ***
+
 ### Reference  
 * [Create your first function using Visual Studio Code](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code)
