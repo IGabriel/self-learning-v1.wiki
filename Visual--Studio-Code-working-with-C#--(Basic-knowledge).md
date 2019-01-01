@@ -71,6 +71,9 @@ Can be run on cmd, PowerShell or Visual Studio Code Terminal
 * Remove a project from solution:  
 `dotnet sln MyFirstDotNetCoreSoluiton.sln remove MyLibrary\MyLibrary.csproj`  
 
+***  
+Example code: [MyFirstDotNetCoreSoluiton](https://github.com/IGabriel/self-learning-v1/tree/master/MyFirstDotNetCoreSoluiton)  
+
 ***
 ### References
 * [Using .NET Core in Visual Studio Code](https://code.visualstudio.com/docs/other/dotnet)  
