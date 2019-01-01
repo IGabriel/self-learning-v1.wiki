@@ -27,7 +27,10 @@ Run Visual Studio code, install the extensions:
 [Sign in to Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#sign-in-to-azure)  
 [Publish the project to Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#publish-the-project-to-azure)  
 [Test your function in Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#test-your-function-in-azure)  
-***
+***  
+Example code:  
+[AzureFunctionLearning](https://github.com/IGabriel/AzureFunctionLearning)  
 
+***  
 ### Reference  
 * [Create your first function using Visual Studio Code](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code)
