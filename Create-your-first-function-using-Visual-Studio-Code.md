@@ -20,15 +20,13 @@ Run Visual Studio code, install the extensions:
 > [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)  
 > [Azure Functions for Visual Studio Code ](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions)  
 ***
-### Sign in to Azure  
-In Visual Studio Code, select the Azure logo to display the Azure: Functions area  
-![select the Azure logo](https://github.com/IGabriel/self-learning-v1/blob/master/Wiki/Create%20your%20first%20function%20using%20Visual%20Studio%20Code/select%20the%20Azure%20logo.png)  
-Click "Sign in to Azure"  
-When prompted on lower right corner, select **Copy & Open**  
-Paste the copied code in the **Device Login** page, verify the sign in for Visual Studio Code, then select **Continue**.  
-Complete the sign in using your Azure account credentials. After you have successfully signed in, you can close the browser.  
-***  
-### Create an Azure Functions project
+### Create, run and publish Azure function
+[Create an Azure Functions project](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#create-an-azure-functions-project)  
+[Create an HTTP triggered function](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#create-an-http-triggered-function)  
+[Test the function locally](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#test-the-function-locally)  
+[Sign in to Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#sign-in-to-azure)  
+[Publish the project to Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#publish-the-project-to-azure)  
+[Test your function in Azure](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#test-your-function-in-azure)  
 ***
 
 ### Reference  
