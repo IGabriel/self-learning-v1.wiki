@@ -1,6 +1,6 @@
 ### Visual Studio Code
 * [Create your first .Net core console using Visual Studio Code](https://github.com/IGabriel/self-learning-v1/wiki/Create-your-first-.Net-core-console-using-Visual-Studio-Code)  
-* [Create your first function using Visual Studio Code](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code)
+* [Create your first function using Visual Studio Code](https://github.com/IGabriel/self-learning-v1/wiki/Create-your-first-function-using-Visual-Studio-Code)
 
 ***
 ### Git
