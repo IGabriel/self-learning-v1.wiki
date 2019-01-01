@@ -1,5 +1,5 @@
 ### Visual Studio Code
-* [Visual Studio Code working with C# (Basic knowledge)](https://github.com/IGabriel/self-learning-v1/wiki/Visual--Studio-Code-working-with-C%23--(Basic-knowledge))  
+* [Create your first .Net core console using Visual Studio Code](https://github.com/IGabriel/self-learning-v1/wiki/Create-your-first-.Net-core-console-using-Visual-Studio-Code)  
 * [Create your first function using Visual Studio Code](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code)
 
 ***
