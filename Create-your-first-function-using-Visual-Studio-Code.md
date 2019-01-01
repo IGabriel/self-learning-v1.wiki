@@ -28,7 +28,7 @@ When prompted on lower right corner, select **Copy & Open**
 Paste the copied code in the **Device Login** page, verify the sign in for Visual Studio Code, then select **Continue**.  
 Complete the sign in using your Azure account credentials. After you have successfully signed in, you can close the browser.  
 ***  
-
+### Create an Azure Functions project
 ***
 
 ### Reference  
