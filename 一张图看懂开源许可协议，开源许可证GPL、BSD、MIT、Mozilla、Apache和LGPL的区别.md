@@ -1,0 +1,1 @@
+![Licenses](https://github.com/IGabriel/self-learning-v1/blob/master/Wiki/Images/License.jpg)
