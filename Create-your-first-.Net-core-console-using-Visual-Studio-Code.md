@@ -80,3 +80,7 @@ Example code: [MyFirstDotNetCoreSoluiton](https://github.com/IGabriel/self-learn
 * [Working with C#](https://code.visualstudio.com/docs/languages/csharp)  
 * [dotnet command](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet?tabs=netcore21)  
 * [Desktop .NET Framework](https://github.com/OmniSharp/omnisharp-vscode/wiki/Desktop-.NET-Framework)  
+
+
+dotnet sln .\EncryptedClientServer.sln remove .\Common\Common.csproj
+dotnet remove .\ClientConsole\ClientConsole.csproj reference .\EncryptedClient\EncryptedClient.csproj
